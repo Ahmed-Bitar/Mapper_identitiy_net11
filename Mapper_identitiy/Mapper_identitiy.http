@@ -1,0 +1,11 @@
+@Mapper_identitiy_HostAddress = http://localhost:5185
+
+GET {{Mapper_identitiy_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Mapper_identitiy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
